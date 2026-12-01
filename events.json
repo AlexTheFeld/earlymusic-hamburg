@@ -164,7 +164,7 @@
     "adresse": "Steintorplatz 1, 20099 Hamburg",
     "link": "https://www.komponistenquartier.de/de/aktuelles/veranstaltungen/2026/06_Juni/2026.06.19_HTG_Finazzi.php",
     "beschreibung": "Filippo Finazzi zum 250. Todestag: Die lange vergessenen Kompositionen des Hamburger Opernstars des 18. Jahrhunderts, die erstmals wieder in Hamburg zu hören sein werden",
-    "beschreibung_en": "Filippo Finazzi on the 250th anniversary of his death: The long-forgotten compositions of the 18th-century Hamburg opera star, which are to be heard in Hamburg once again for the first time",
+    "beschreibung_en": "Filippo Finazzi on the 250th anniversary of his death: The long-forgotten compositions of the 18th-century Hamburg opera star, which are to be heard again in Hamburg for the first time",
     "slug": "2026-06-19-kerstin-dietl"
   },
   {
@@ -416,7 +416,7 @@
     "adresse": "Am Mariendom 1, 20099 Hamburg",
     "link": "https://www.mariendomhamburg.de/termin/hamburger-orgelsommer-20260903/",
     "beschreibung": "Werke von Nicolaus Hasse, Georg Böhm, Heinrich Scheidemann, John Dowland, Aurelio Virgiliano u.a.",
-    "beschreibung_en": "Works by Nicolaus Hasse, Georg Böhm, Heinrich Scheidemann, John Dowland, Aurelio Virgiliano and others",
+    "beschreibung_en": "Works by Nicolaus Hasse, Georg Böhm, Heinrich Scheidemann, John Dowland, Aurelio Virgiliano and others.",
     "slug": "2026-09-03-andreas-kammenos"
   },
   {
@@ -980,7 +980,7 @@
     "adresse": "Platz der Deutschen Einheit 4, 20457 Hamburg",
     "link": "https://www.elbphilharmonie.de/de/programm/monteverdi-marienvesper-lionel-sow/28408",
     "beschreibung": "Claudio Monteverdi: \"Vespro della Beata Vergine\"",
-    "beschreibung_en": "Claudio Monteverdi: \"Vespro della Beata Vergine\"",
+    "beschreibung_en": "Claudio Monteverdi: ‘Vespro della Beata Vergine’",
     "slug": "2026-12-16-balthasarneumannchor-und-orchester"
   },
   {
@@ -994,6 +994,18 @@
     "beschreibung": "Werke von  J. S. Bach, D. Buxtehude, H. Purcell u.a., sowie Arrangements von populären Weihnachtsliedern",
     "beschreibung_en": "Works by J. S. Bach, D. Buxtehude, H. Purcell and others, as well as arrangements of popular Christmas carols",
     "slug": "2026-12-20-blockfloetenquartett-la-rosignola"
+  },
+  {
+    "datum": "22.12.2026",
+    "uhrzeit": "19:30",
+    "titel": "Claudio Monteverdi & Ignazio Donati: Marienvesper (1610)",
+    "ensemble": "Ensemble Polyharmonique",
+    "ort": "Hauptkirche St. Michaelis",
+    "adresse": "Englische Planke 1, 20459 Hamburg",
+    "link": "https://st-michaelis.de/termine/konzert-marienvesper/",
+    "beschreibung": "",
+    "beschreibung_en": "",
+    "slug": "2026-12-22-ensemble-polyharmonique"
   },
   {
     "datum": "27.12.2026",
@@ -1016,7 +1028,7 @@
     "adresse": "Spielbudenpl. 29 - 30, 20359 Hamburg",
     "link": "https://www.balthasar-neumann.com/de/die-stimme-der-gesellschaft/",
     "beschreibung": "Opernpasticcio aus Werken von Johann Mattheson und seines Wirkungskreises",
-    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and his circle",
+    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and those associated with him",
     "slug": "2027-01-15-balthasarneumannsolistinnen"
   },
   {
@@ -1040,7 +1052,7 @@
     "adresse": "Spielbudenpl. 29 - 30, 20359 Hamburg",
     "link": "https://www.balthasar-neumann.com/de/die-stimme-der-gesellschaft/",
     "beschreibung": "Opernpasticcio aus Werken von Johann Mattheson und seines Wirkungskreises",
-    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and those associated with him",
+    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and his circle",
     "slug": "2027-01-17-balthasarneumannsolistinnen"
   },
   {
@@ -1150,6 +1162,30 @@
     "beschreibung": "Hinweis: Anmeldung erforderlich",
     "beschreibung_en": "Please note: Registration required",
     "slug": "2027-02-25-jing-tang"
+  },
+  {
+    "datum": "21.03.2027",
+    "uhrzeit": "18:00",
+    "titel": "J. S. Bach: Matthäus-Passion",
+    "ensemble": "Chor St. Michaelis & Solisten, Orchester St. Michaelis, Jörg Endebrock (Leitung)",
+    "ort": "Hauptkirche St. Michaelis",
+    "adresse": "Englische Planke 1, 20459 Hamburg",
+    "link": "https://st-michaelis.de/termine/konzert-matthaeus-passion/",
+    "beschreibung": "",
+    "beschreibung_en": "",
+    "slug": "2027-03-21-chor-st-michaelis-solisten"
+  },
+  {
+    "datum": "26,03.2027",
+    "uhrzeit": "18:00",
+    "titel": "J. S. Bach: Johannes-Passion",
+    "ensemble": "Chor St. Michaelis & Solisten, Concerto Köln, Jörg Endebrock (Leitung)",
+    "ort": "Hauptkirche St. Michaelis",
+    "adresse": "Englische Planke 1, 20459 Hamburg",
+    "link": "https://st-michaelis.de/termine/konzert-bach-johannes-passion/",
+    "beschreibung": "",
+    "beschreibung_en": "",
+    "slug": "26-03-2027-chor-st-michaelis-solisten"
   },
   {
     "datum": "27.04.2027",

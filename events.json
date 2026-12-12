@@ -164,7 +164,7 @@
     "adresse": "Steintorplatz 1, 20099 Hamburg",
     "link": "https://www.komponistenquartier.de/de/aktuelles/veranstaltungen/2026/06_Juni/2026.06.19_HTG_Finazzi.php",
     "beschreibung": "Filippo Finazzi zum 250. Todestag: Die lange vergessenen Kompositionen des Hamburger Opernstars des 18. Jahrhunderts, die erstmals wieder in Hamburg zu hören sein werden",
-    "beschreibung_en": "Filippo Finazzi on the 250th anniversary of his death: The long-forgotten compositions of the 18th-century Hamburg opera star, which are to be heard again in Hamburg for the first time",
+    "beschreibung_en": "Filippo Finazzi on the 250th anniversary of his death: The long-forgotten compositions of the 18th-century Hamburg opera star, which are to be heard in Hamburg once again for the first time",
     "slug": "2026-06-19-kerstin-dietl"
   },
   {
@@ -188,7 +188,7 @@
     "adresse": "Am Markt, hinter der Kirche 16, 23867 Sülfeld",
     "link": "https://www.hamburger-ratsmusik.de/konzerte.html?lang=de",
     "beschreibung": "Filippo Finazzi zum 250. Todestag",
-    "beschreibung_en": "Filippo Finazzi: the 250th anniversary of his death",
+    "beschreibung_en": "Filippo Finazzi: 250th anniversary of his death",
     "slug": "2026-06-20-kerstin-dietl"
   },
   {
@@ -848,7 +848,7 @@
     "adresse": "Englische Planke 1, 20459 Hamburg",
     "link": "https://www.st-michaelis.de/michel-musik/veranstaltungsreihen/kryptakonzerte",
     "beschreibung": "Werke von J.S. Bach, Heinrich Ignaz Franz von Biber, Johann Paul von Westhoff u.a.",
-    "beschreibung_en": "Works by J.S. Bach, Heinrich Ignaz Franz von Biber, Johann Paul von Westhoff and others",
+    "beschreibung_en": "Works by J.S. Bach, Heinrich Ignaz Franz von Biber, Johann Paul von Westhoff and others.",
     "slug": "2026-11-18-rachel-podger"
   },
   {
@@ -872,7 +872,7 @@
     "adresse": "Werner-Otto-Straße 21-27, 22179 Hamburg",
     "link": "https://www.balthasar-neumann.com/de/die-stimme-der-gesellschaft/",
     "beschreibung": "Opernpasticcio aus Werken von Johann Mattheson und seines Wirkungskreises",
-    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and his circle",
+    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and those associated with him",
     "slug": "2026-11-26-balthasarneumannsolistinnen"
   },
   {
@@ -920,7 +920,7 @@
     "adresse": "Peterstraße 31, 20355 Hamburg",
     "link": "https://www.komponistenquartier.de/de/aktuelles/veranstaltungen/2026/12_Dezember/2026.12.01_HTG_Preistraegerkonzert.php",
     "beschreibung": "Lieder von H. Purcell, J. Dowland, G. P. Telemann, F. Schubert, R. Schumann u. a.",
-    "beschreibung_en": "Songs by H. Purcell, J. Dowland, G. P. Telemann, F. Schubert, R. Schumann and others",
+    "beschreibung_en": "Songs by H. Purcell, J. Dowland, G. P. Telemann, F. Schubert, R. Schumann and others.",
     "slug": "2026-12-01-jonas-schuenke"
   },
   {
@@ -996,6 +996,18 @@
     "slug": "2026-12-16-balthasarneumannchor-und-orchester"
   },
   {
+    "datum": "18.12.2026",
+    "uhrzeit": "19:30",
+    "titel": "Advent- und weihnachtliche Orgelmusik von J.S. Bach",
+    "ensemble": "Hildegard Schmahl (Lesung), Dagmar Lübking (Orgel)",
+    "ort": "Evangelisch-reformierte Kirche",
+    "adresse": "Palmaille 2, 22767 Hamburg",
+    "link": "https://www.erk-hamburg.de/2026/12/02/advent-und-weihnachtliches-orgelkonzert/",
+    "beschreibung": "Neue Reihe für Alte Musik: Weihnachtsgeschichte (Lesung) und Orgelmusik von J.S. Bach",
+    "beschreibung_en": "New series on early music: A Christmas story (reading) and organ music by J.S. Bach",
+    "slug": "2026-12-18-hildegard-schmahl"
+  },
+  {
     "datum": "20.12.2026",
     "uhrzeit": "17:00",
     "titel": "Bach, Barock & Let it Snow",
@@ -1040,7 +1052,7 @@
     "adresse": "Spielbudenpl. 29 - 30, 20359 Hamburg",
     "link": "https://www.balthasar-neumann.com/de/die-stimme-der-gesellschaft/",
     "beschreibung": "Opernpasticcio aus Werken von Johann Mattheson und seines Wirkungskreises",
-    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and those associated with him",
+    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and his circle",
     "slug": "2027-01-15-balthasarneumannsolistinnen"
   },
   {
@@ -1064,7 +1076,7 @@
     "adresse": "Spielbudenpl. 29 - 30, 20359 Hamburg",
     "link": "https://www.balthasar-neumann.com/de/die-stimme-der-gesellschaft/",
     "beschreibung": "Opernpasticcio aus Werken von Johann Mattheson und seines Wirkungskreises",
-    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and those associated with him",
+    "beschreibung_en": "An opera pastiche based on works by Johann Mattheson and his circle",
     "slug": "2027-01-17-balthasarneumannsolistinnen"
   },
   {
@@ -1078,6 +1090,30 @@
     "beschreibung": "Werke von Georg Philipp Telemann, Reinhard Keiser, Silvius Leopold Weiss u.a.",
     "beschreibung_en": "Works by Georg Philipp Telemann, Reinhard Keiser, Silvius Leopold Weiss and others",
     "slug": "2026-12-20-ensemble-i-zefirelli"
+  },
+  {
+    "datum": "10.01.2027",
+    "uhrzeit": "15:00",
+    "titel": "Tag der Blockflöte: Yoga-Konzert",
+    "ensemble": "Luise Catenhusen (Blockflöte), Yvonne Dombrowski (Gesang)",
+    "ort": "Tanzstudio der Musikschule Lüneburg",
+    "adresse": "St.-Ursula-Weg 7, 21335 Lüneburg",
+    "link": "https://musikschule-lueneburg.de/9-events/1350-musik-yoga-veranstaltung",
+    "beschreibung": "Yin Yoga trifft auf Alte Musik (John Dowland, Thomas Selle u.a.) und freie Improvisation",
+    "beschreibung_en": "Yin Yoga meets early music (John Dowland, Thomas Selle and others) and free improvisation",
+    "slug": "2027-01-10-luise-catenhusen"
+  },
+  {
+    "datum": "10.01.2027",
+    "uhrzeit": "16:30",
+    "titel": "Tag der Blockflöte: Yoga-Konzert",
+    "ensemble": "Luise Catenhusen (Blockflöte), Yvonne Dombrowski (Gesang)",
+    "ort": "Tanzstudio der Musikschule Lüneburg",
+    "adresse": "St.-Ursula-Weg 7, 21335 Lüneburg",
+    "link": "https://musikschule-lueneburg.de/9-events/1350-musik-yoga-veranstaltung",
+    "beschreibung": "Yin Yoga trifft auf Alte Musik (John Dowland, Thomas Selle u.a.) und freie Improvisation",
+    "beschreibung_en": "Yin Yoga meets early music (John Dowland, Thomas Selle and others) and free improvisation",
+    "slug": "2027-01-10-luise-catenhusen-2"
   },
   {
     "datum": "15.01.2027",
@@ -1164,6 +1200,30 @@
     "slug": "2027-01-31-vlauto-vivo"
   },
   {
+    "datum": "06.02.2027",
+    "uhrzeit": "",
+    "titel": "Barocker Klang aus Venedig",
+    "ensemble": "Kammerchor Fontana d'Israel, Rachel Harris & Ensemble Schirokko auf historischen Instrumenten (Streicher, Zinken, Posaunen und Orgel), Isolde Kittel-Zerer (Leitung)",
+    "ort": "Hauptkirche St. Katharinen",
+    "adresse": "Katharinenkirchhof 1, 20457 Hamburg",
+    "link": "https://www.fontanaisrael.de/kopie-von-kontakt",
+    "beschreibung": "Werke von Claudio Monteverdi, Giovanni Gabrieli, Heinrich Schütz und Michael Praetorius - Uhrzeit wird noch bekanntgegeben",
+    "beschreibung_en": "Works by Claudio Monteverdi, Giovanni Gabrieli, Heinrich Schütz and Michael Praetorius – time to be announced",
+    "slug": "2027-02-06-kammerchor-fontana-disrael"
+  },
+  {
+    "datum": "07.02.2027",
+    "uhrzeit": "",
+    "titel": "Barocker Klang aus Venedig",
+    "ensemble": "Kammerchor Fontana d'Israel, Rachel Harris & Ensemble Schirokko auf historischen Instrumenten (Streicher, Zinken, Posaunen und Orgel), Isolde Kittel-Zerer (Leitung)",
+    "ort": "Hauptkirche St. Katharinen",
+    "adresse": "Katharinenkirchhof 1, 20457 Hamburg",
+    "link": "https://www.fontanaisrael.de/kopie-von-kontakt",
+    "beschreibung": "Werke von Claudio Monteverdi, Giovanni Gabrieli, Heinrich Schütz und Michael Praetorius - Uhrzeit wird noch bekanntgegeben",
+    "beschreibung_en": "Works by Claudio Monteverdi, Giovanni Gabrieli, Heinrich Schütz and Michael Praetorius – time to be announced",
+    "slug": "2027-02-07-kammerchor-fontana-disrael"
+  },
+  {
     "datum": "14.02.2027",
     "uhrzeit": "16:00",
     "titel": "Abschlusskonzert des Streicherworkshops mit Bernhard Forck",
@@ -1212,7 +1272,7 @@
     "slug": "2027-03-21-chor-st-michaelis-solisten"
   },
   {
-    "datum": "26,03.2027",
+    "datum": "26.03.2027",
     "uhrzeit": "18:00",
     "titel": "J. S. Bach: Johannes-Passion",
     "ensemble": "Chor St. Michaelis & Solisten, Concerto Köln, Jörg Endebrock (Leitung)",
@@ -1221,7 +1281,7 @@
     "link": "https://st-michaelis.de/termine/konzert-bach-johannes-passion/",
     "beschreibung": "",
     "beschreibung_en": "",
-    "slug": "26-03-2027-chor-st-michaelis-solisten"
+    "slug": "2027-03-26-chor-st-michaelis-solisten"
   },
   {
     "datum": "27.04.2027",
